@@ -1,6 +1,4 @@
-## Hi there 👋
-
-**shilpagupta4-cloud/shilpagupta4-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi I am Shilpa Gupta . 
 
 Strategic product and program leader with 18+ years of experience building AI/ML-powered products, and leading data-driven digital transformations across global Fortune 500 firms. Proven success in delivering high-impact digital and data-science solutions, leading cross-functional teams, driving business growth and scaling global programs to optimize efficiency and revenue growth. 
 
