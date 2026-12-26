@@ -1,6 +1,5 @@
 ## Hi there 👋
 
-<!--
 **shilpagupta4-cloud/shilpagupta4-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Strategic product and program leader with 18+ years of experience building AI/ML-powered products, and leading data-driven digital transformations across global Fortune 500 firms. Proven success in delivering high-impact digital and data-science solutions, leading cross-functional teams, driving business growth and scaling global programs to optimize efficiency and revenue growth. 
@@ -29,4 +28,3 @@ I am an avid reader and practice meditation daily. I love doing cycling, running
 3. [A Practical Guide to Building Agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/) (OpenAI): when to build an agent, and how to add guardrails.
 4. [Choose a Design Pattern for Your Agentic AI System](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system) (Google Cloud): the trade-offs between cost, latency and complexity.
 5. [AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) (NIST): a voluntary foundation for AI governance.
--->
